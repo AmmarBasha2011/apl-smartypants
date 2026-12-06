@@ -1,0 +1,20 @@
+{
+  "name": "smartypants",
+  "package": "smartypants",
+  "version": "1.0.0",
+  "title": "مكتبة smartypants — مكتبة smartypants للغة APL للغة APL",
+  "description": "مكتبة smartypants للغة APL. كلمات عربية للغة APL تلف حزمة smartypants.",
+  "entry": "smartypants_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "smartypants"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "smartypants"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-smartypants"
+}
