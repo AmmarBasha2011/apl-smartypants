@@ -3,7 +3,7 @@
  "package": "smartypants",
  "version": "1.0.0",
  "title": "مكتبة smartypants للغة APL",
- "description": "مكتبة smartypants للغة APL. كلمات عربية للغة APL تلف حزمة smartypants.",
+ "description": "تحسين علامات الترقيم الطباعية بأسماء عربية: الاقتباسات والشرطات.",
  "entry": "smartypants_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
